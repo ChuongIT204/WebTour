@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="100%" height="100%" preserveAspectRatio="xMidYMid slice">
+  <rect width="400" height="300" fill="#f1f5f9"/>
+  <g opacity="0.3">
+    <circle cx="200" cy="120" r="40" fill="#cbd5e1" />
+    <path d="M160 160 Q 200 130 240 160 L 260 180 Q 280 190 300 180 L 320 160 L 320 220 L 80 220 L 80 160 L 100 140 Q 130 110 160 160 Z" fill="#cbd5e1"/>
+  </g>
+  <text x="50%" y="240" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" fill="#94a3b8" text-anchor="middle" dominant-baseline="middle">Hình ảnh không có sẵn</text>
+</svg>
